@@ -6,7 +6,7 @@ import 'package:http/http.dart' as http;
 import 'package:flutter_polyline_points/flutter_polyline_points.dart';
 
 
-const String googleApiKey = "AIzaSyA2MN1SkE0KjcUHfjqgpgY3qOaFK4MZDLs";
+const String googleApiKey = "API";
 
 void main() => runApp(const PlannGoApp());
 
